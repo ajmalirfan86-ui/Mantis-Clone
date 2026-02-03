@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajmal Automation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-item active">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span>My View</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fa-solid fa-list-check"></i>
+                <span>View Issues</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fa-regular fa-pen-to-square"></i>
+                <span>Report Issue</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fa-solid fa-rotate"></i>
+                <span>Change Log</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fa-solid fa-road"></i>
+                <span>Roadmap</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Modern UI</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fa-solid fa-table-columns"></i>
+                <span>Kanban</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fa-solid fa-book"></i>
+                <span>Wiki</span>
+            </div>
+            <div class="sidebar-collapse">
+                <i class="fa-solid fa-chevron-left"></i>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="brand">
+                    <span>Ajmal Automation</span>
+                </div>
+                <div class="header-controls">
+                    <button class="btn-report"><i class="fa-solid fa-pen-to-square"></i> Report Issue</button>
+                    <div class="dropdown">
+                        <span>All Projects</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="user-profile">
+                        <i class="fa-solid fa-user-gear"></i>
+                        <span>Ajmal.K</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="help">
+                        <i class="fa-solid fa-question"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Sub Header (Breadcrumbs/User Info) -->
+            <div class="sub-header">
+                <div class="user-info">
+                    <i class="fa-solid fa-user"></i>
+                    <span class="username">Ajmal.K ( Ajmal K )</span>
+                    <span class="role">reporter</span>
+                </div>
+                <div class="right-links">
+                    <span>Recently Visited: <a href="#">16714</a>, <a href="#">16797</a>, <a href="#">16615</a>, <a href="#">16752</a>, <a href="#">16583</a></span>
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Issue #">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Left Column -->
+                <div class="left-column">
+                    <!-- Unassigned Issues Widget -->
+                    <div class="widget">
+                        <div class="widget-header blue-header">
+                            <div class="widget-title">
+                                <i class="fa-solid fa-bars-progress"></i>
+                                <span>Unassigned</span>
+                                <span class="count">1 - 10 / 1 / 14</span>
+                            </div>
+                            <div class="widget-controls">
+                                <button class="btn-sm">View Issues</button>
+                                <i class="fa-solid fa-caret-up"></i>
+                            </div>
+                        </div>
+                        <div class="widget-content" id="unassigned-list">
+                            <!-- Items will be populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Reported by Me Widget -->
+                    <div class="widget">
+                        <div class="widget-header blue-header">
+                            <div class="widget-title">
+                                <i class="fa-solid fa-list"></i>
+                                <span>Reported by Me</span>
+                                <span class="count">1 - 10 / 260</span>
+                            </div>
+                            <div class="widget-controls">
+                                <button class="btn-sm">View Issues</button>
+                                <i class="fa-solid fa-caret-up"></i>
+                            </div>
+                        </div>
+                        <div class="widget-content" id="reported-list">
+                            <!-- Items will be populated by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Timeline) -->
+                <div class="right-column">
+                    <div class="widget">
+                        <div class="widget-header gray-header">
+                            <div class="widget-title">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>Timeline</span>
+                            </div>
+                            <div class="widget-controls">
+                                <i class="fa-solid fa-caret-up"></i>
+                            </div>
+                        </div>
+                        <div class="timeline-controls">
+                            <button class="btn-xs">Prev</button>
+                            <span>2026-01-27 .. 2026-02-03</span>
+                        </div>
+                        <div class="widget-content scrollable" id="timeline-list">
+                            <!-- Items will be populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
